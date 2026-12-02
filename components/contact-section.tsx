@@ -58,6 +58,9 @@ export function ContactSection() {
                   <p className="text-[11px] uppercase tracking-[0.24em] text-paper/35">
                     Brisbane based · ABN {site.abn}
                   </p>
+                  <p className="text-[11px] uppercase tracking-[0.24em] text-paper/35">
+                    {`QBCC Licence No. ${site.qbccLicenceNo}`}
+                  </p>
                 </div>
               </div>
             </div>

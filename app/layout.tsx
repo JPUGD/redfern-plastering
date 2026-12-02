@@ -96,6 +96,16 @@ const jsonLd = {
     name: "ABN",
     value: site.abn,
   },
+  hasCredential: {
+    "@type": "EducationalOccupationalCredential",
+    name: "QBCC Licence",
+    identifier: site.qbccLicenceNo,
+    credentialCategory: site.qbccLicenceClass,
+    recognizedBy: {
+      "@type": "Organization",
+      name: "Queensland Building and Construction Commission",
+    },
+  },
 };
 
 export default function RootLayout({

@@ -12,6 +12,13 @@ export const site = {
   whatsappHref:
     "https://wa.me/61425743992?text=Hi%20Redfern%2C%20I%27d%20like%20a%20quote%20for%20some%20plastering%20work.",
   abn: "61 947 738 353",
+  /** QBCC licence number, as supplied by the business. */
+  qbccLicenceNo: "15662571",
+  /**
+   * Licence class shown on the public QBCC licensee register for 15662571
+   * (licensee REDFERN, TIMOTHY; status Active). Do not invent other classes.
+   */
+  qbccLicenceClass: "Plastering Drywall",
   city: "Brisbane",
   state: "QLD",
   country: "AU",

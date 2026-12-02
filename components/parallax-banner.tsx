@@ -69,6 +69,12 @@ export function ParallaxBanner({
             disruption. We take pride in the finish — because the finish is
             the job. Based in {site.city}, {site.state}.
           </p>
+          <p className="mt-6 text-[11px] font-semibold uppercase tracking-[0.26em] text-paper/50">
+            {`QBCC Licence No. ${site.qbccLicenceNo}`}
+          </p>
+          <p className="mt-2 text-[11px] uppercase tracking-[0.22em] text-paper/40">
+            {site.qbccLicenceClass}
+          </p>
         </Reveal>
       </div>
     </section>

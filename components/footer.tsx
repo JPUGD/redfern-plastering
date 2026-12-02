@@ -26,6 +26,9 @@ export function Footer() {
             <p className="mt-3 text-xs uppercase tracking-[0.22em] text-paper/40">
               ABN {site.abn}
             </p>
+            <p className="mt-2 text-xs uppercase tracking-[0.22em] text-paper/40">
+              {`QBCC Licence No. ${site.qbccLicenceNo}`}
+            </p>
           </div>
 
           <nav aria-label="Services">

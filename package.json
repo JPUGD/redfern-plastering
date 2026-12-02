@@ -12,7 +12,7 @@
   },
   "dependencies": {
     "@eslint/eslintrc": "^3.3.7",
-    "@next/third-parties": "^15.5.27",
+    "@next/third-parties": "^15.5.29",
     "@tailwindcss/postcss": "^4.3.3",
     "@types/node": "^26.6.4",
     "@types/react": "^19.3.0",
@@ -23,7 +23,7 @@
     "eslint-config-next": "^16.3.8",
     "framer-motion": "^14.0.0",
     "gray-matter": "^4.0.3",
-    "next": "^15.5.27",
+    "next": "^15.5.29",
     "next-mdx-remote": "^6.0.0",
     "postcss": "^8.5.28",
     "react": "^19.3.0",

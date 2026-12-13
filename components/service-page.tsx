@@ -16,6 +16,12 @@ const POPS_GUIDE = {
   text: "Why a filled dimple comes back, and when a run of pops means the sheet has let go.",
 };
 
+const CORNICE_GUIDE = {
+  href: "/guides/cracked-cornice",
+  title: "Why cornice cracks come back",
+  text: "How to spot an open corner joint, when to keep clear and what to photograph for a quote.",
+};
+
 const CRACK_GUIDE = {
   href: "/guides/plaster-cracks-queensland",
   title: "Plaster cracks guide",
@@ -38,7 +44,7 @@ const RELATED_GUIDES: Record<string, { href: string; title: string; text: string
   "plaster-repairs": [POPS_GUIDE, CRACK_GUIDE, HANGING_GUIDE],
   "plasterboard-installation": [HANGING_GUIDE],
   "ceiling-repairs": [POPS_GUIDE, CRACK_GUIDE, LEAK_GUIDE],
-  "cornice-repairs": [CRACK_GUIDE],
+  "cornice-repairs": [CORNICE_GUIDE, CRACK_GUIDE],
   "sagging-ceiling-repairs": [POPS_GUIDE, LEAK_GUIDE],
   "water-damage-plaster-repairs": [LEAK_GUIDE],
   "insurance-plaster-repairs": [LEAK_GUIDE],
